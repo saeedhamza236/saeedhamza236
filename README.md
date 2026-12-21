@@ -1,5 +1,5 @@
 # Hi, I'm Saeed Hamza ABDULLAHI 👋
-### Développeur Web Full Stack | Kénitra, Maroc
+### Développeur Web et Mobile Full Stack | Kénitra, Maroc
 
 Titulaire d'une **Licence (Bac+3) en Génie Informatique (Développement Web Full Stack)**, je conçois des applications web modernes, sécurisées et évolutives en utilisant **React**, **Python / Django**, et les outils d'IA modernes (**Cursor, Claude, Codex, ChatGPT, Gemini, Lovable**).
 
@@ -11,6 +11,7 @@ Titulaire d'une **Licence (Bac+3) en Génie Informatique (Développement Web Ful
 ### 🛠️ Compétences Techniques & Outils (Tech Stack)
 
 * **Frontend :** HTML5, CSS3, Bootstrap, JavaScript (ES6+), TypeScript, React
+* **Mobile Development :** React Native, Expo, Expo Go, TypeScript
 * **Backend & APIs :** Python, Django, REST APIs, Postman, RBAC (Contrôle d'accès par rôles)
 * **Sécurité Web :** Protection XSS, CSRF, Clickjacking, configuration CORS, sécurisation de l'authentification
 * **Bases de Données & Déploiement :** PostgreSQL, SQLite, SQL, Git / GitHub, PythonAnywhere
@@ -20,6 +21,10 @@ Titulaire d'une **Licence (Bac+3) en Génie Informatique (Développement Web Ful
 ---
 
 ### 🚀 Projets & Réalisations Techniques (Featured Projects)
+
+#### 📱 Company Newsroom — Application Mobile d'Actualités d'Entreprise (En cours)
+* **Stack :** React Native, Expo, TypeScript
+* **Description :** Conception et développement d'une application mobile permettant aux clients de consulter les actualités et annonces d'une entreprise. Développement de l'interface mobile avec React Native et Expo. Intégration future d'un backend Python / Django et d'une API REST.
 
 #### 🏠 KeniLiving — Plateforme Immobilière Full Stack
 * **Stack :** React, TypeScript, Python / Django, PostgreSQL
