@@ -1,7 +1,7 @@
 # Hi, I'm Saeed Hamza ABDULLAHI 👋
 ### Développeur Web et Mobile Full Stack | Kénitra, Maroc
 
-Titulaire d'une **Licence (Bac+3) en Génie Informatique (Développement Web Full Stack)**, je conçois des applications web modernes, sécurisées et évolutives en utilisant **React**, **Python / Django**, et les outils d'IA modernes (**Cursor, Claude, Codex, ChatGPT, Gemini, Lovable**).
+Titulaire d'une **Licence (Bac+3) en Génie Informatique (Développement Web Full Stack)**, je conçois des applications web et mobiles modernes, sécurisées et évolutives en utilisant **React, React Native, Expo, Python / Django**, ainsi que les outils d'IA modernes (**Cursor, Claude, Codex, ChatGPT, Gemini, Lovable**).
 
 📍 **Localisation :** Kénitra, Maroc (Disponible immédiatement en présentiel)  
 📧 **Contact :** saeedhamzaabdullahi6@gmail.com  
